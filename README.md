@@ -7,7 +7,7 @@
 <div align="center">
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=30&duration=2600&pause=900&color=C77DFF&center=true&vCenter=true&width=650&height=70&lines=Hi%2C+I'm+Bhavya+Kumar;CSE+undergraduate;Building+one+idea+at+a+time" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=30&duration=2600&pause=900&color=C77DFF&center=true&vCenter=true&width=650&height=70&lines=Hi%2C+I'm+Gauravi+Roy;CSE+undergraduate;Building+one+idea+at+a+time" alt="Typing introduction" />
   </a>
 
   <p>
