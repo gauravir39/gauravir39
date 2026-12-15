@@ -1,4 +1,3 @@
-
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
@@ -107,41 +106,42 @@ meaningful.
 
 ## ✦ What Sparks My Curiosity
 
-<img align="left" width="45" src="https://skillicons.dev/icons?i=spring&theme=dark" />
-
-**Backend Development**
-
-Understanding server-side logic, database connectivity 
-and how applications work behind the scenes.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Backend Development</h3>
+      <p>
+        Understanding server-side logic, database connectivity 
+        and how applications work behind the scenes.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Problem Solving</h3>
+      <p>
+        Strengthening logical thinking through algorithms, 
+        recursion, backtracking and dynamic programming.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Building Applications</h3>
+      <p>
+        Turning everyday problems into practical solutions 
+        while applying what I have learned.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Exploration & Innovation</h3>
+      <p>
+        Experimenting with technologies, participating in 
+        hackathons and exploring unfamiliar ideas.
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
-
-<img align="left" width="45" src="https://skillicons.dev/icons?i=cpp&theme=dark" />
-
-**Problem Solving**
-
-Strengthening logical thinking through algorithms, 
-recursion, backtracking and dynamic programming.
-
-<br/>
-
-<img align="left" width="45" src="https://skillicons.dev/icons?i=java&theme=dark" />
-
-**Building Applications**
-
-Turning everyday problems into practical solutions 
-while applying what I have learned.
-
-<br/>
-
-<img align="left" width="45" src="https://skillicons.dev/icons?i=github&theme=dark" />
-
-**Exploration & Innovation**
-
-Experimenting with technologies, participating in 
-hackathons and exploring unfamiliar ideas.
-
-<br/><br/>
 
 ---
 
@@ -185,29 +185,41 @@ learning-journey/
 
 ## ✦ Beyond the Classroom
 
-> Exploring technology beyond textbooks through 
-> experimentation, collaboration and real-world challenges.
-
-### 01 — Document Intelligence
-
-<img src="https://img.shields.io/badge/HACKATHON-302044?style=flat-square&logoColor=white" />
-
-Explored automated information extraction from financial 
-documents, invoices and insurance forms, with a focus 
-on accuracy and data validation.
-
-`Document Processing` `Information Extraction` `Data Validation`
+Learning beyond the classroom through hackathons, 
+experimentation and real-world problem solving.
 
 <br/>
 
-### 02 — Healthcare Innovation
-
-<img src="https://img.shields.io/badge/HACKATHON-302044?style=flat-square&logoColor=white" />
-
-Worked on a pharmacogenomics project exploring the 
-intersection of healthcare, genetic data and technology.
-
-`Healthcare Technology` `Genetic Data` `Risk Reporting`
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 — Document Intelligence</h3>
+      <p>
+        Explored automated information extraction from 
+        financial documents, invoices and insurance forms, 
+        with a focus on accuracy and data validation.
+      </p>
+      <p>
+        <code>Document Processing</code>
+        <code>Information Extraction</code>
+        <code>Data Validation</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 — Healthcare Innovation</h3>
+      <p>
+        Worked on a pharmacogenomics project exploring 
+        the intersection of healthcare, genetic data 
+        and technology.
+      </p>
+      <p>
+        <code>Healthcare Technology</code>
+        <code>Genetic Data</code>
+        <code>Risk Reporting</code>
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
