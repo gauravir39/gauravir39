@@ -57,9 +57,6 @@ class Gauravi {
 }
 ```
 
-I enjoy understanding how things work, exploring new 
-possibilities and turning what I learn into something 
-meaningful.
 
 <br/>
 
@@ -103,40 +100,6 @@ meaningful.
 
 ---
 
-<!-- ==================== INTERESTS ==================== -->
-
-## ✦ What Sparks My Curiosity
-
-<div align="center">
-
-  <h2>Understand. Build. Explore.</h2>
-
-  <img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-302044?style=for-the-badge&logo=spring&logoColor=C77DFF" />
-
-  <img src="https://img.shields.io/badge/PROBLEM_SOLVING-302044?style=for-the-badge&logo=cplusplus&logoColor=C77DFF" />
-
-  <img src="https://img.shields.io/badge/INNOVATION-302044?style=for-the-badge&logo=github&logoColor=C77DFF" />
-
-  <br/><br/>
-
-  <p>
-    I'm curious about what happens behind the interface,<br/>
-    how a problem can be solved differently,<br/>
-    and how an idea can become something useful.
-  </p>
-
-  <sub>
-    JAVA &nbsp; / &nbsp;
-    BACKEND SYSTEMS &nbsp; / &nbsp;
-    ALGORITHMS &nbsp; / &nbsp;
-    EXPLORATION
-  </sub>
-
-</div>
-
-<br/>
-
----
 
 <!-- ==================== LEARNING JOURNEY ==================== -->
 
@@ -195,6 +158,5 @@ learning-journey/
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:240046,50:7B2CBF,100:C77DFF&height=120&section=footer" width="100%" />
 
-  <sub>Built with curiosity, purpose and a willingness to grow.</sub>
 
 </div>
