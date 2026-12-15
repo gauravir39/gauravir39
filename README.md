@@ -93,18 +93,11 @@ outside_the_terminal:
 
 ### `> git status`
 
-<div align="center">
 
-  <img src="https://github-readme-stats.vercel.app/api?username=bhavyaku11&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=C77DFF&icon_color=7DD3FC&text_color=C9D1D9" height="165" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhavyaku11&layout=compact&hide_border=true&bg_color=0D1117&title_color=C77DFF&text_color=C9D1D9" height="165" alt="Most used languages" />
-
-</div>
 
 <br />
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/bhavyaku11/bhavyaku11/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" width="92%" />
-</div>
+
 
 <br />
 
