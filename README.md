@@ -107,39 +107,19 @@ meaningful.
 
 ## ✦ What Sparks My Curiosity
 
-<div align="center">
+*There's always something more to discover behind a line of code.*
 
-  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="55" alt="Frontend" />
-  &nbsp; ⟶ &nbsp;
-  <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="55" alt="Controller" />
-  &nbsp; ⟶ &nbsp;
-  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="55" alt="Service" />
-  &nbsp; ⟶ &nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="55" alt="Database" />
+**`01` &nbsp; Behind the interface**
 
-  <p>
-    <code>Frontend → Controller → Service → Database</code>
-  </p>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Understanding how servers, databases and application logic work together.
 
-  <p>
-    <i>Understanding what happens behind every request.</i>
-  </p>
+**`02` &nbsp; Beyond the obvious solution**
 
-</div>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Exploring different approaches to solving a problem through algorithms and logical thinking.
 
-<br/>
+**`03` &nbsp; From an idea to something useful**
 
-**01 / Develop**
-
-Java, backend systems, database connectivity and application architecture.
-
-**02 / Solve**
-
-Logical thinking through algorithms, recursion, backtracking and dynamic programming.
-
-**03 / Explore**
-
-New technologies, hackathons and practical solutions to everyday problems.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Experimenting, building and learning through real-world challenges.
 
 <br/>
 
@@ -185,69 +165,27 @@ learning-journey/
 
 ## ✦ Beyond the Classroom
 
-<sub>EXPERIENCE LOG / HACKATHONS & EXPLORATION</sub>
+> **◉ &nbsp; HyperAPI Finance Hackathon**
+>
+> <sub>FINTECH / DOCUMENT INTELLIGENCE</sub>
+>
+> Explored extracting and validating information from
+> complex financial documents, invoices and insurance forms.
+>
+> `Invoices` · `Data Extraction` · `Validation`
 
-<br/>
+> **◉ &nbsp; Pharmacogenomics Hackathon**
+>
+> <sub>HEALTHCARE / GENETIC DATA</sub>
+>
+> Explored genetic data processing, medication-response
+> risk classification and structured reporting.
+>
+> `VCF Parsing` · `Genomics` · `Risk Analysis`
 
-<details>
-  <summary>
-    <b>01 — HyperAPI Finance Hackathon</b>
-    <br/>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <sub>Document Intelligence · Financial Technology</sub>
-  </summary>
-
-  <br/>
-
-  **The Challenge**
-
-  Extracting meaningful information from complex financial
-  documents, invoices and insurance forms.
-
-  **What I explored**
-
-  - Multi-page document processing.
-  - Structured information extraction.
-  - Mathematical and financial data validation.
-  - Building solutions within a limited timeframe.
-
-  **Experience:** Four-hour hackathon.
-
-  `Document Processing` `FinTech` `Data Validation`
-
-</details>
-
-<br/>
-
-<details>
-  <summary>
-    <b>02 — Pharmacogenomics Hackathon</b>
-    <br/>
-    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    <sub>Healthcare Technology · Genetic Data</sub>
-  </summary>
-
-  <br/>
-
-  **The Challenge**
-
-  Exploring how genetic information can help identify 
-  potential differences in medication response.
-
-  **What I explored**
-
-  - Genetic data interpretation.
-  - VCF file processing.
-  - Drug-response risk classification.
-  - Structured risk reporting.
-
-  `Healthcare` `Genetic Data` `Data Processing`
-
-</details>
-
-<br/>
-
-<sub>Every challenge is an opportunity to learn something unfamiliar.</sub>
+<sub>
+  <i>Different domains. Different challenges. Always something new to learn.</i>
+</sub>
 
 <br/>
 
