@@ -107,19 +107,32 @@ meaningful.
 
 ## ✦ What Sparks My Curiosity
 
-*There's always something more to discover behind a line of code.*
+<div align="center">
 
-**`01` &nbsp; Behind the interface**
+  <h2>Understand. Build. Explore.</h2>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Understanding how servers, databases and application logic work together.
+  <img src="https://img.shields.io/badge/BACKEND_DEVELOPMENT-302044?style=for-the-badge&logo=spring&logoColor=C77DFF" />
 
-**`02` &nbsp; Beyond the obvious solution**
+  <img src="https://img.shields.io/badge/PROBLEM_SOLVING-302044?style=for-the-badge&logo=cplusplus&logoColor=C77DFF" />
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Exploring different approaches to solving a problem through algorithms and logical thinking.
+  <img src="https://img.shields.io/badge/INNOVATION-302044?style=for-the-badge&logo=github&logoColor=C77DFF" />
 
-**`03` &nbsp; From an idea to something useful**
+  <br/><br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Experimenting, building and learning through real-world challenges.
+  <p>
+    I'm curious about what happens behind the interface,<br/>
+    how a problem can be solved differently,<br/>
+    and how an idea can become something useful.
+  </p>
+
+  <sub>
+    JAVA &nbsp; / &nbsp;
+    BACKEND SYSTEMS &nbsp; / &nbsp;
+    ALGORITHMS &nbsp; / &nbsp;
+    EXPLORATION
+  </sub>
+
+</div>
 
 <br/>
 
@@ -165,27 +178,39 @@ learning-journey/
 
 ## ✦ Beyond the Classroom
 
-> **◉ &nbsp; HyperAPI Finance Hackathon**
->
-> <sub>FINTECH / DOCUMENT INTELLIGENCE</sub>
->
-> Explored extracting and validating information from
-> complex financial documents, invoices and insurance forms.
->
-> `Invoices` · `Data Extraction` · `Validation`
+### <img src="https://img.shields.io/badge/01-7B2CBF?style=for-the-badge&logo=readthedocs&logoColor=white" height="25" /> &nbsp; HyperAPI Finance Hackathon
 
-> **◉ &nbsp; Pharmacogenomics Hackathon**
->
-> <sub>HEALTHCARE / GENETIC DATA</sub>
->
-> Explored genetic data processing, medication-response
-> risk classification and structured reporting.
->
-> `VCF Parsing` · `Genomics` · `Risk Analysis`
+<sub>FINTECH &nbsp; / &nbsp; DOCUMENT INTELLIGENCE</sub>
 
-<sub>
-  <i>Different domains. Different challenges. Always something new to learn.</i>
-</sub>
+Explored extracting structured information from financial 
+documents, invoices and insurance forms, with an emphasis 
+on accuracy and financial data validation.
+
+<img src="https://img.shields.io/badge/Document_Extraction-302044?style=flat-square" />
+<img src="https://img.shields.io/badge/Data_Validation-302044?style=flat-square" />
+<img src="https://img.shields.io/badge/FinTech-302044?style=flat-square" />
+
+---
+
+### <img src="https://img.shields.io/badge/02-7B2CBF?style=for-the-badge&logo=databricks&logoColor=white" height="25" /> &nbsp; Pharmacogenomics Hackathon
+
+<sub>HEALTHCARE &nbsp; / &nbsp; GENETIC DATA</sub>
+
+Explored how genetic information can be processed 
+to generate structured medication-response risk reports, 
+connecting technology with healthcare innovation.
+
+<img src="https://img.shields.io/badge/VCF_Parsing-302044?style=flat-square" />
+<img src="https://img.shields.io/badge/Genetic_Data-302044?style=flat-square" />
+<img src="https://img.shields.io/badge/Risk_Classification-302044?style=flat-square" />
+
+<br/><br/>
+
+<div align="center">
+  <sub>
+    Different domains · Real-world challenges · Continuous learning
+  </sub>
+</div>
 
 <br/>
 
