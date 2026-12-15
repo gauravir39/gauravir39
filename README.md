@@ -27,7 +27,7 @@
 ### `> whoami`
 
 ```yaml
-name      : Bhavya Kumar
+name      : Gauravi Roy
 role      : CSE undergraduate
 location  : Bengaluru, Karnataka, India
 degree    : B.Tech CSE · Semester 3
@@ -114,6 +114,6 @@ outside_the_terminal:
 
   <br /><br />
 
-  <sub>Made with curiosity · Bengaluru, India · Bhavya Kumar</sub>
+  <sub>Made with curiosity · Bengaluru, India · Gauravi Roy</sub>
 
 </div>
