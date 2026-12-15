@@ -1,3 +1,4 @@
+
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
@@ -106,40 +107,39 @@ meaningful.
 
 ## ✦ What Sparks My Curiosity
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Backend Development</h3>
-      <p>
-        Understanding server-side logic, database connectivity 
-        and how applications work behind the scenes.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Problem Solving</h3>
-      <p>
-        Strengthening logical thinking through algorithms, 
-        recursion, backtracking and dynamic programming.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Building Applications</h3>
-      <p>
-        Turning everyday problems into practical solutions 
-        while applying what I have learned.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Exploration & Innovation</h3>
-      <p>
-        Experimenting with technologies, participating in 
-        hackathons and exploring unfamiliar ideas.
-      </p>
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+  <img src="https://skillicons.dev/icons?i=html&theme=dark" width="55" alt="Frontend" />
+  &nbsp; ⟶ &nbsp;
+  <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="55" alt="Controller" />
+  &nbsp; ⟶ &nbsp;
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="55" alt="Service" />
+  &nbsp; ⟶ &nbsp;
+  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="55" alt="Database" />
+
+  <p>
+    <code>Frontend → Controller → Service → Database</code>
+  </p>
+
+  <p>
+    <i>Understanding what happens behind every request.</i>
+  </p>
+
+</div>
+
+<br/>
+
+**01 / Develop**
+
+Java, backend systems, database connectivity and application architecture.
+
+**02 / Solve**
+
+Logical thinking through algorithms, recursion, backtracking and dynamic programming.
+
+**03 / Explore**
+
+New technologies, hackathons and practical solutions to everyday problems.
 
 <br/>
 
@@ -185,41 +185,69 @@ learning-journey/
 
 ## ✦ Beyond the Classroom
 
-Learning beyond the classroom through hackathons, 
-experimentation and real-world problem solving.
+<sub>EXPERIENCE LOG / HACKATHONS & EXPLORATION</sub>
 
 <br/>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 — Document Intelligence</h3>
-      <p>
-        Explored automated information extraction from 
-        financial documents, invoices and insurance forms, 
-        with a focus on accuracy and data validation.
-      </p>
-      <p>
-        <code>Document Processing</code>
-        <code>Information Extraction</code>
-        <code>Data Validation</code>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 — Healthcare Innovation</h3>
-      <p>
-        Worked on a pharmacogenomics project exploring 
-        the intersection of healthcare, genetic data 
-        and technology.
-      </p>
-      <p>
-        <code>Healthcare Technology</code>
-        <code>Genetic Data</code>
-        <code>Risk Reporting</code>
-      </p>
-    </td>
-  </tr>
-</table>
+<details>
+  <summary>
+    <b>01 — HyperAPI Finance Hackathon</b>
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <sub>Document Intelligence · Financial Technology</sub>
+  </summary>
+
+  <br/>
+
+  **The Challenge**
+
+  Extracting meaningful information from complex financial
+  documents, invoices and insurance forms.
+
+  **What I explored**
+
+  - Multi-page document processing.
+  - Structured information extraction.
+  - Mathematical and financial data validation.
+  - Building solutions within a limited timeframe.
+
+  **Experience:** Four-hour hackathon.
+
+  `Document Processing` `FinTech` `Data Validation`
+
+</details>
+
+<br/>
+
+<details>
+  <summary>
+    <b>02 — Pharmacogenomics Hackathon</b>
+    <br/>
+    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    <sub>Healthcare Technology · Genetic Data</sub>
+  </summary>
+
+  <br/>
+
+  **The Challenge**
+
+  Exploring how genetic information can help identify 
+  potential differences in medication response.
+
+  **What I explored**
+
+  - Genetic data interpretation.
+  - VCF file processing.
+  - Drug-response risk classification.
+  - Structured risk reporting.
+
+  `Healthcare` `Genetic Data` `Data Processing`
+
+</details>
+
+<br/>
+
+<sub>Every challenge is an opportunity to learn something unfamiliar.</sub>
 
 <br/>
 
