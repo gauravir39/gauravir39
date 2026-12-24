@@ -40,7 +40,7 @@
 class Gauravi {
 
     String degree = "B.Tech in Computer Science";
-    String university = "Medhavi Skills University";
+    String university = "PW Institute of Innovation";
     String interest = "Backend Development";
 
     String[] languages = {"Java", "C++", "C", "JavaScript", "SQL"};
